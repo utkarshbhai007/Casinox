@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080808" />
+    <meta
+      name="description"
+      content="Casinox premium stainless-steel drying solutions for modern homes."
+    />
+    <title>Casinox — Drying, Redefined.</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html" aria-label="Casinox home">
+        <img src="./assets/casinox-logo.png" alt="Casinox" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="index.html" class="active">Home <span>↗</span></a>
+        <a href="about.html">About <span>↗</span></a>
+        <a href="product.html">Product <span>↗</span></a>
+        <a href="contact.html">Contact <span>↗</span></a>
+      </nav>
+    </div>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span>A new standard in everyday living</p>
+          <h1 id="hero-title">Drying,<br /><em>redefined.</em></h1>
+          <p class="hero-intro">
+            A three-tier stainless-steel drying stand engineered to carry more,
+            move effortlessly and disappear neatly when the work is done.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-light js-buy-now" type="button">Buy Now — ₹4,499 <span>→</span></button>
+            <a class="button button-ghost" href="product.html">View Specifications</a>
+          </div>
+          <div class="hero-proof" aria-label="Key product features">
+            <div><strong>50 kg</strong><span>Load capacity</span></div>
+            <div><strong>58 ft</strong><span>Drying space</span></div>
+            <div><strong>360°</strong><span>Locking wheels</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-frame">
+            <img
+              src="./assets/casinox-hero.webp"
+              alt="Casinox three-tier stainless-steel cloth drying stand"
+            />
+            <span class="frame-index">01 / 05</span>
+            <span class="frame-note">Luxury 3-tier stand</span>
+          </div>
+          <div class="metal-orbit" aria-hidden="true"></div>
+          <div class="floating-card floating-card-top">
+            <span>Material</span><strong>Stainless steel</strong>
+          </div>
+          <div class="floating-card floating-card-bottom">
+            <span>Footprint</span><strong>Folds in seconds</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Stainless strength</span><b>✦</b><span>Refined living</span><b>✦</b>
+          <span>Effortless utility</span><b>✦</b><span>Stainless strength</span><b>✦</b>
+          <span>Refined living</span><b>✦</b><span>Effortless utility</span><b>✦</b>
+        </div>
+      </section>
+
+      <section class="statement section-pad" id="features">
+        <div class="section-label reveal"><span>01</span><p>Why Casinox</p></div>
+        <div class="statement-grid">
+          <h2 class="reveal">More room for life.<br /><em>Less room for laundry.</em></h2>
+          <div class="statement-copy reveal reveal-delay">
+            <p>
+              Casinox turns an everyday necessity into a considered object—strong
+              enough for family-sized loads, refined enough to belong in a modern home.
+            </p>
+            <a class="inline-link" href="about.html">Read our design philosophy <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="feature-number">01</span>
+            <div class="feature-glyph glyph-layers" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3>Three tiers. One compact footprint.</h3>
+            <p>Generous vertical drying space without taking over your balcony or utility area.</p>
+          </article>
+          <article class="feature-card reveal reveal-delay">
+            <span class="feature-number">02</span>
+            <div class="feature-glyph glyph-wheel" aria-hidden="true"><i></i></div>
+            <h3>Move it, without lifting it.</h3>
+            <p>Smooth 360° locking wheels make sun, shade and indoor drying easy to navigate.</p>
+          </article>
+          <article class="feature-card reveal reveal-delay-2">
+            <span class="feature-number">03</span>
+            <div class="feature-glyph glyph-fold" aria-hidden="true"><i></i><i></i></div>
+            <h3>Open wide. Fold away.</h3>
+            <p>Independent foldable wings give you flexible capacity and effortless storage.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="product-section section-pad" id="product">
+        <div class="section-label reveal"><span>02</span><p>The stand</p></div>
+        <div class="product-layout">
+          <div class="product-gallery reveal">
+            <div class="gallery-stage">
+              <img
+                id="gallery-image"
+                src="./assets/casinox-lifestyle.webp"
+                alt="Casinox drying stand in a contemporary balcony"
+              />
+              <div class="gallery-chip">Designed for indoor &amp; outdoor living</div>
+            </div>
+            <div class="gallery-thumbs" aria-label="Product image gallery">
+              <button class="thumb active" type="button" data-src="./assets/casinox-lifestyle.webp" data-alt="Casinox drying stand in a contemporary balcony">
+                <img src="./assets/casinox-lifestyle.webp" alt="" />
+              </button>
+              <button class="thumb" type="button" data-src="./assets/casinox-hero.webp" data-alt="Casinox three-tier stand in a premium interior">
+                <img src="./assets/casinox-hero.webp" alt="" />
+              </button>
+              <button class="thumb" type="button" data-src="./assets/casinox-detail.webp" data-alt="Close-up of the Casinox stainless-steel frame and wheel">
+                <img src="./assets/casinox-detail.webp" alt="" />
+              </button>
+              <button class="thumb" type="button" data-src="./assets/casinox-foldable.webp" data-alt="Foldable Casinox drying stand design">
+                <img src="./assets/casinox-foldable.webp" alt="" />
+              </button>
+            </div>
+          </div>
+
+          <div class="product-panel reveal reveal-delay">
+            <p class="product-kicker">Casinox Signature Series</p>
+            <h2>3-Tier Luxury Stainless-Steel Drying Stand</h2>
+            <p class="product-description">
+              Strong where it matters, smooth where it moves and beautifully
+              proportioned for the way homes live today.
+            </p>
+
+            <div class="product-status">
+              <div><span>Availability</span><strong style="color: #0b7e3e;"><i></i> In Stock (Dispatched in 24h)</strong></div>
+              <div><span>Special Price</span><strong>₹4,499 <small style="font-size: 13px; text-decoration: line-through; color: #888; font-weight: 400;">₹7,999</small></strong></div>
+            </div>
+
+            <ul class="product-points">
+              <li><span>01</span><p><strong>55 stainless-steel rods</strong> for organised, high-capacity drying.</p></li>
+              <li><span>02</span><p><strong>14 dedicated hanger slots</strong> for shirts, dresses and delicate garments.</p></li>
+              <li><span>03</span><p><strong>Heavy-duty 50 kg capacity</strong> designed for everyday family loads.</p></li>
+              <li><span>04</span><p><strong>Rust-resistant Grade 304</strong> with 5-year anti-corrosion assurance.</p></li>
+            </ul>
+
+            <button class="button button-solid button-full js-buy-now" type="button">
+              Buy Now with Razorpay (₹4,499) <span>→</span>
+            </button>
+            <p class="microcopy">Free Express Insured Shipping across India • 7-Day Replacement Guarantee.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="engineering section-pad" id="engineering">
+        <div class="section-label section-label-light reveal"><span>03</span><p>Engineered details</p></div>
+        <div class="engineering-head">
+          <h2 class="reveal">Built tall.<br /><em>Folds small.</em></h2>
+          <p class="reveal reveal-delay">
+            Every proportion is designed to create maximum usable drying space,
+            while the folding frame keeps storage effortless.
+          </p>
+        </div>
+
+        <div class="engineering-grid">
+          <div class="engineering-image reveal">
+            <img src="./assets/casinox-specs.webp" alt="Casinox stand dimensions and bearing capacity" />
+            <span>Dimensions shown for product reference</span>
+          </div>
+          <div class="spec-stack reveal reveal-delay">
+            <div class="spec-row"><span>Maximum load</span><strong>50 <small>kg</small></strong></div>
+            <div class="spec-row"><span>Total drying space</span><strong>58 <small>ft</small></strong></div>
+            <div class="spec-row"><span>Stainless-steel rods</span><strong>55</strong></div>
+            <div class="spec-row"><span>Hanger positions</span><strong>14</strong></div>
+            <div class="spec-row"><span>Wheel rotation</span><strong>360<small>°</small></strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lifestyle-banner">
+        <img src="./assets/casinox-lifestyle.webp" alt="Casinox stand in a modern balcony setting" />
+        <div class="lifestyle-overlay"></div>
+        <div class="lifestyle-copy reveal">
+          <p class="eyebrow eyebrow-light"><span></span>Made for real homes</p>
+          <h2>Sun when you want it.<br /><em>Space when you need it.</em></h2>
+          <a class="button button-light" href="product.html">Explore the Signature Series <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="faq section-pad" id="faq">
+        <div class="section-label reveal"><span>04</span><p>Common questions</p></div>
+        <div class="faq-layout">
+          <div class="faq-intro reveal">
+            <h2>Everything you<br />need to know.</h2>
+            <p>Clear answers for a considered purchase.</p>
+          </div>
+          <div class="faq-list reveal reveal-delay">
+            <details>
+              <summary>Is the Casinox stand suitable for balconies?<span>+</span></summary>
+              <p>Yes. Its vertical design, foldable wings and locking wheels make it ideal for balconies, utility areas and indoor spaces.</p>
+            </details>
+            <details>
+              <summary>How much weight can it carry?<span>+</span></summary>
+              <p>The heavy-duty frame is designed for loads up to 50 kg when weight is distributed evenly across the tiers.</p>
+            </details>
+            <details>
+              <summary>Can the stand be folded for storage?<span>+</span></summary>
+              <p>Yes. The wings fold inward to create a compact footprint when the stand is not in use.</p>
+            </details>
+            <details>
+              <summary>Does it move while fully loaded?<span>+</span></summary>
+              <p>The 360° castor wheels allow smooth movement, while the locking mechanism helps keep the stand securely in place.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="launch-cta section-pad">
+        <div class="launch-orbit" aria-hidden="true"></div>
+        <p class="eyebrow eyebrow-light reveal"><span></span>Direct Purchase</p>
+        <h2 class="reveal">Make room for<br /><em>better living.</em></h2>
+        <p class="reveal">Experience unmatched durability. Order your Casinox 3-Tier Stand today with Razorpay.</p>
+        <button class="button button-light js-buy-now reveal" type="button">Buy Now — ₹4,499 <span>→</span></button>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="./assets/casinox-logo.png" alt="Casinox" />
+          <p>Stainless strength.<br />Refined living.</p>
+        </div>
+        <div class="footer-links">
+          <div><span>Pages</span><a href="index.html">Home</a><a href="about.html">About</a><a href="product.html">Product</a><a href="contact.html">Contact</a></div>
+          <div><span>Help</span><a href="#faq">FAQs</a><button class="link-button js-buy-now" type="button">Order Stand</button><a href="contact.html">Customer Care</a></div>
+          <div><span>Connect</span><a href="contact.html">Inquiries</a><a href="#" aria-label="Instagram placeholder">Instagram</a><a href="#" aria-label="Facebook placeholder">Facebook</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Casinox</span><span>Premium stainless-steel homeware</span></div>
+    </footer>
+
+    <!-- Razorpay Checkout & Buying Modal -->
+    <dialog class="checkout-dialog" id="checkout-dialog">
+      <button class="dialog-close" type="button" aria-label="Close checkout">×</button>
+      
+      <div id="checkout-form-container">
+        <div class="checkout-header">
+          <h2>Complete Your Order</h2>
+          <p>Direct from manufacturer • 100% genuine Grade 304 stainless steel</p>
+        </div>
+
+        <div class="checkout-product-card">
+          <img class="checkout-thumb" src="./assets/casinox-hero.webp" alt="Casinox 3-Tier Stand" />
+          <div class="checkout-prod-info">
+            <h3>Casinox Signature 3-Tier Stand</h3>
+            <p>Austenitic SS304 • 50 kg Load Capacity</p>
+            <strong style="color:#111; font-size: 15px;">₹4,499 each</strong>
+          </div>
+          <div class="checkout-qty-control" aria-label="Quantity selector">
+            <button class="checkout-qty-btn" id="checkout-qty-minus" type="button" aria-label="Decrease quantity">−</button>
+            <span class="checkout-qty-val" id="checkout-qty-val">1</span>
+            <button class="checkout-qty-btn" id="checkout-qty-plus" type="button" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+
+        <form id="checkout-form">
+          <div class="checkout-form-grid">
+            <div class="form-two-col">
+              <div class="checkout-field">
+                <label for="cust-name">Full Name *</label>
+                <input id="cust-name" name="name" type="text" placeholder="e.g. Rahul Sharma" required />
+              </div>
+              <div class="checkout-field">
+                <label for="cust-phone">Mobile Phone (for Razorpay &amp; Courier) *</label>
+                <input id="cust-phone" name="phone" type="tel" placeholder="e.g. 9876543210" pattern="[0-9]{10}" title="Please enter a 10-digit mobile number" required />
+              </div>
+            </div>
+
+            <div class="checkout-field">
+              <label for="cust-email">Email Address *</label>
+              <input id="cust-email" name="email" type="email" placeholder="e.g. rahul.sharma@example.com" required />
+            </div>
+
+            <div class="checkout-field">
+              <label for="cust-address">Delivery Address (Flat / House No., Street, Area) *</label>
+              <textarea id="cust-address" name="address" placeholder="Complete postal address for courier delivery" required></textarea>
+            </div>
+
+            <div class="form-two-col">
+              <div class="checkout-field">
+                <label for="cust-city">City *</label>
+                <input id="cust-city" name="city" type="text" placeholder="e.g. Mumbai" required />
+              </div>
+              <div class="checkout-field">
+                <label for="cust-pincode">Pincode *</label>
+                <input id="cust-pincode" name="pincode" type="text" placeholder="e.g. 400001" pattern="[0-9]{6}" title="6-digit postal pincode" required />
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout-pricing-table">
+            <div class="checkout-pricing-row">
+              <span>Item Subtotal</span>
+              <strong id="checkout-subtotal">₹4,499</strong>
+            </div>
+            <div class="checkout-pricing-row">
+              <span>Express Insured Shipping</span>
+              <strong style="color: #0b7e3e;">FREE</strong>
+            </div>
+            <div class="checkout-pricing-row">
+              <span>5-Year Rust Immunity Warranty</span>
+              <strong style="color: #0b7e3e;">Included</strong>
+            </div>
+            <div class="checkout-pricing-row total">
+              <span>Total Payable</span>
+              <span id="checkout-total">₹4,499</span>
+            </div>
+          </div>
+
+          <button class="checkout-pay-btn" type="submit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span id="checkout-pay-label">Pay ₹4,499 with Razorpay</span>
+          </button>
+
+          <div class="checkout-trust-badge">
+            <span class="badge-lock">🔒</span>
+            <span>Secured by Razorpay • UPI, Cards, NetBanking, Wallets</span>
+          </div>
+        </form>
+      </div>
+
+      <div class="checkout-success-view" id="checkout-success-view" hidden>
+        <div class="checkout-success-icon">✓</div>
+        <h3>Order Confirmed!</h3>
+        <p>Thank you for purchasing the Casinox Signature Stand.</p>
+        <div class="checkout-order-id">Order Ref: <span id="receipt-order-id">CSX-849201</span></div>
+        
+        <div class="checkout-receipt-details">
+          <div><span>Amount Paid</span><strong id="receipt-amount">₹4,499</strong></div>
+          <div><span>Razorpay Payment ID</span><span id="receipt-payment-id" style="font-family:monospace;">pay_live_xxx</span></div>
+          <div><span>Customer Name</span><span id="receipt-name">Customer</span></div>
+          <div><span>Contact Phone</span><span id="receipt-phone">+91 9876543210</span></div>
+          <div><span>Delivery Timeline</span><strong>3–5 Business Days (Express)</strong></div>
+          <div><span>Status</span><span style="color:#0b7e3e;font-weight:600;">Processing Dispatch</span></div>
+        </div>
+        
+        <button class="button button-solid" type="button" onclick="window.print()">Print Order Receipt</button>
+      </div>
+    </dialog>
+  </body>
+</html>
